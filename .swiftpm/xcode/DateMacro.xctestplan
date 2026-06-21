@@ -1,0 +1,24 @@
+{
+  "configurations" : [
+    {
+      "id" : "39B6896A-FDF5-4833-A1F0-8A4486C4607E",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "performanceAntipatternCheckerEnabled" : true
+  },
+  "testTargets" : [
+    {
+      "target" : {
+        "containerPath" : "container:",
+        "identifier" : "DateMacroTests",
+        "name" : "DateMacroTests"
+      }
+    }
+  ],
+  "version" : 1
+}
